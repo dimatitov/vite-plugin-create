@@ -33,7 +33,6 @@
     },
     "store": {
       "path": "stores/{{name}}",
-      "fileNameStyle": "camelCase",
       "filesTS": {
         "{{name}}.ts": "templates/store/zustand.ts"
       },
